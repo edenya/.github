@@ -38,14 +38,6 @@ back-office des maîtres du jeu, le wiki et les outils autour. La version 5, en 
   l'analyse statique (PHPStan) et le style (PHP-CS-Fixer, PHP_CodeSniffer) sur chaque demande de
   fusion, et tient le dépôt à zéro erreur.
 
-**Comment nous travaillons**
-
-- Le code s'écrit pour être lu par un développeur qui n'était pas là quand il a été écrit : des noms
-  qui portent le sens, une méthode pour une tâche.
-- Le français partout, jusque dans les tables, les classes et les méthodes : un `perso` reste un `perso`.
-- Ce qu'un joueur remarque a sa ligne dans le journal des modifications, le jour même, en mots de joueur.
-- Un texte qu'un joueur a écrit n'est jamais retouché.
-
 ## Nos dépôts publics
 
 - [edenya-dokuwiki-theme](https://github.com/edenya/edenya-dokuwiki-theme) : le thème du wiki,
